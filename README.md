@@ -11,7 +11,7 @@ pip install -r requirements.txt
 jupyter notebook chicago-hardship-income-analysis.ipynb
 ```
 
-No API key or paid database required — the notebook builds a local SQLite
+No API key or paid database required the notebook builds a local SQLite
 database from a public CSV on first run.
 
 ## What this covers
@@ -20,7 +20,7 @@ database from a public CSV on first run.
 - Answered the core dataset questions using SQL (row counts, hardship extremes,
   income thresholds, highest/lowest hardship areas)
 - Extended the analysis with three of my own questions: the lowest-hardship area,
-  the income gap between high- and low-hardship areas, and how often poverty and
+  the income gap between high and low-hardship areas, and how often poverty and
   unemployment overlap
 - Visualized income vs. hardship with a scatter plot, then layered in poverty rate
   as a third variable using color
@@ -28,7 +28,7 @@ database from a public CSV on first run.
 ## Key findings
 
 - Per-capita income and hardship index are strongly negatively correlated, but
-  the relationship isn't linear — income matters most for lower-income areas,
+  the relationship isn't linear income matters most for lower-income areas,
   and the effect flattens out above roughly $50,000
 - Areas with hardship index above 70 average about $13,400 in per-capita income,
   versus about $43,500 for areas with hardship index below 30 — over a 3x gap
