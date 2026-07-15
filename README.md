@@ -31,7 +31,7 @@ database from a public CSV on first run.
   the relationship isn't linear income matters most for lower-income areas,
   and the effect flattens out above roughly $50,000
 - Areas with hardship index above 70 average about $13,400 in per-capita income,
-  versus about $43,500 for areas with hardship index below 30 — over a 3x gap
+  versus about $43,500 for areas with hardship index below 30 over a 3x gap
 - 30 of Chicago's 78 community areas (about 38%) face both high poverty and
   high unemployment at once, suggesting these factors tend to compound rather
   than occur independently
